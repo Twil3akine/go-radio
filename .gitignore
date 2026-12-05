@@ -1,0 +1,10 @@
+# Built binaries
+go-radio
+go-radio-*
+
+# Local audio files
+music/*.mp3
+music/**/*.mp3
+
+# OS files
+.DS_Store
